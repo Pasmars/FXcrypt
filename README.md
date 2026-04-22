@@ -1,0 +1,2 @@
+# FXcrypt
+PNL calculator
